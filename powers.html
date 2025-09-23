@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="./scripts/jquery.js" defer></script>
+    <script src="./scripts/global.js" defer></script>
+    <script src="./scripts/powerd.js" defer></script>
+    <script src="./scripts/powers.js" defer></script>
+    <link rel="icon" href="./assets/icon.gif" type="image/gif">
+    <title>awesome skyblock calculators(TM)</title>
+</head>
+<body>
+    <script>0</script> <!--remove flash of unstyled content with epic strange hacky fix in firefox-->
+    <a href="index.html"><button id="return"><img src="./assets/icons/caret-left-solid-full.svg"></button></a>
+    <h1 class="center">Power Stone Calculator</h1>
+    <p>This calculator is to find out what the best power stone is for you based on your current magical power.</p>
+    <p>This calculator does not apply to Mage - if you are mage, use Sighted (cheap) or Bizzare (very expensive).</p>
+    <p class="bold">Make sure you turn off your current power and are holding your weapon + wearing your combat armor when checking your stats!</p>
+    <h3>Calculator</h3>
+    <form>
+        <div class="form-element">
+            <label for="mp">Magical Power</label>
+            <input type="text" name="mp">
+        </div>
+        <div class="form-element">
+            <label for="strength">Strength</label>
+            <input type="text" name="strength">
+        </div>
+        <div class="form-element">
+            <label for="critDamage">Crit Damage</label>
+            <input type="text" name="critDamage">
+        </div>
+        <div class="form-element">
+            <label for="bas">Bonus Attack Speed</label>
+            <input type="text" name="bas">
+        </div>
+        <div class="form-element i-love-css">
+            <label for="shortbow">Using a shortbow?</label>
+            <input type="checkbox" name="shortbow">
+        </div>
+    </form>
+    <button id="calculate" onclick="calculate()">Calculate</button>
+    <div id="error"></div>
+    <table hidden=true><tbody></tbody></table>
+</body>
+</html>

@@ -1,0 +1,137 @@
+/* 
+https://coolors.co/palette/f8f9fa-e9ecef-dee2e6-ced4da-adb5bd-6c757d-495057-343a40-212529
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root {
+    --color-bg: #212529;
+    --color-bg-light: #343A40;
+    --color-textbox: #495057;
+    --color-text: #F8F9FA;
+    --color-error: #FF5555;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+body {
+    padding: 10px;
+    font-family: "Funnel Sans";
+    font-size: 20px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.form-element {
+    display: grid;
+    grid-template-columns: auto 100px;
+    gap: 5px;
+    width: fit-content;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    background-color: var(--color-bg-light);
+    padding: 3px;
+    border-radius: 3px;
+}
+
+.i-love-css {
+    grid-template-columns: auto 1.5em;
+}
+
+label {
+    font-weight: 500;
+}
+
+input {
+    background-color: var(--color-textbox);
+    font-family: inherit;
+    color: inherit;
+    font-size: inherit;
+    border: none;
+    border-radius: 3px;
+    accent-color: var(--color-textbox);
+}
+
+button {
+    font-family: inherit;
+    background-color: var(--color-bg-light);
+    color: inherit;
+    border: none;
+    font-size: inherit;
+    border-radius: 3px;
+    padding: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#return {
+    width: 40px;
+    height: 40px;
+    padding: 0px;
+}
+
+#calculate {
+    background-color: var(--color-textbox);
+    margin-bottom: 10px;
+}
+
+#error {
+    color: var(--color-error);
+    font-weight: bold;
+}
+
+th {
+    background-color: var(--color-bg-light);
+    border: 3px solid var(--color-bg-light);
+    padding: 10px;
+}
+
+td {
+    background-color: var(--color-textbox);
+    border: 3px solid var(--color-bg-light);
+    padding: 3px;
+}
+
+.wiki-red {
+    color: #FF5555
+}
+
+.wiki-cyan {
+    color: #55FFFF
+}
+
+.wiki-green {
+    color: #55FF55
+}
+
+.wiki-blue {
+    color: #5555FF;
+}
+
+.wiki-white {
+    color: #FFFFFF;
+}
+
+.wiki-crimson {
+    color: #AA0000;
+}
+
+.wiki-yellow {
+    color: #FFFF55;
+}
+
+.wiki-teal {
+    color: #00AAAA;
+}
+
+.dashed {
+    text-decoration-line: underline;
+    text-decoration-style: dashed;
+}
