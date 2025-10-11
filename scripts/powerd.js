@@ -485,5 +485,20 @@ let powers = [
         "flat": {
             "ferocity": 7
         }
+    },
+    {
+        "name": "Shaded",
+        "stone": "DARK_ORB",
+        "stoneDisplay": "darkOrb",
+        "combatLevel": 20,
+        "stats": {
+            "strength": 20,
+            "speed": 5,
+            "critDamage": 75
+        },
+        "flat": {
+            "ferocity": 3,
+            "bas": 3
+        }
     }
 ]

@@ -57,6 +57,12 @@ input {
     border: none;
     border-radius: 3px;
     accent-color: var(--color-textbox);
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+input[type="checkbox"]:not(:checked) {
+    filter: brightness(0) saturate(100%) invert(30%) sepia(16%) saturate(336%) hue-rotate(169deg) brightness(92%) contrast(87%);
 }
 
 button {
@@ -100,38 +106,52 @@ td {
 }
 
 .wiki-red {
-    color: #FF5555
+    color: #FF5555;
+    text-shadow: 2px 2px #3D1A1B;
 }
 
 .wiki-cyan {
-    color: #55FFFF
+    color: #55FFFF;
+    text-shadow: 2px 2px #224040;
 }
 
 .wiki-green {
-    color: #55FF55
+    color: #55FF55;
+    text-shadow: 2px 2px #22401C;
 }
 
 .wiki-blue {
     color: #5555FF;
+    text-shadow: 2px 2px #1B1C40;
 }
 
 .wiki-white {
     color: #FFFFFF;
+    text-shadow: 2px 2px #404040;
 }
 
 .wiki-crimson {
     color: #AA0000;
+    text-shadow: 2px 2px #2A0000;
 }
 
 .wiki-yellow {
     color: #FFFF55;
+    text-shadow: 2px 2px #403F1C;
 }
 
 .wiki-teal {
     color: #00AAAA;
+    text-shadow: 2px 2px #102D2D;
 }
 
 .dashed {
     text-decoration-line: underline;
     text-decoration-style: dashed;
+}
+
+.stat-image {
+    width: 1em;
+    vertical-align: middle;
+    margin-right: 2px;
 }

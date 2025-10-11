@@ -43,7 +43,7 @@ function genStatDisplay(stat, val) {
     val = Math.round(val)
     if (val != 0) {
         let statName = stat == "bas" ? "Bonus Attack Speed" : camelToTitle(stat)
-        return `<div class="wiki-${statColors[stat]}">${val} ${statName}</div>`
+        return `<div class="wiki-${statColors[stat]} stat"><img src="./assets/stats/${stat}.png" class="stat-image">${val} ${statName}</div>`
     } else {
         return ""
     }
@@ -65,8 +65,8 @@ function calculate() {
     $("tbody").html(`<tr>
             <th>Name</th>
             <th>Stone</th>
-            <th>Main Stats</th>
-            <th>Other Stats</th>
+            <th title="Stats that affect your DPS" class="dashed">Main Stats</th>
+            <th title="Stats that do not affect your DPS (and Ferocity)" class="dashed">Other Stats</th>
             <th>Combat Level</th>
             <th title="How much more damage your weapon does than base, including your existing stats" class="dashed">Score</th>
         </tr>
@@ -96,7 +96,6 @@ function calculate() {
             },
             "bonusStats": {}
         }) - 1
-        console.log("INVISIBLE...")
         for (let j in i.stats) {
             if (["strength", "critDamage", "bas"].includes(j)) {
                 powerStats[ind].stats[j] = mpm(mp, j, i.stats[j])
